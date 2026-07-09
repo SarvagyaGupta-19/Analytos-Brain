@@ -13,8 +13,6 @@ env/
 .pytest_cache/
 
 # Analytos Brain Generated Data
-pipeline/.ingest_state.json
-pipeline/output/
 agents/output/
 
 # OS Files

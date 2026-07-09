@@ -1,0 +1,171 @@
+{
+  "run_id": "1e16c9c86ef2",
+  "branch": "ingest/1e16c9c86ef2",
+  "timestamp": "2026-07-08T18:26:57.718533+00:00",
+  "files_processed": [
+    "icp-analytos.md"
+  ],
+  "extractions": [
+    {
+      "source_file": "icp-analytos.md",
+      "entities": {
+        "Product": [],
+        "Feature": [],
+        "ProofPoint": [],
+        "Persona": [
+          {
+            "slug": "plant-manager",
+            "title": "Plant Manager",
+            "role_in_deal": "Champion (Stockly)",
+            "cares_about": "Stockouts, expediting chaos, floor discipline",
+            "winning_message": "Fewer stockouts, less firefighting, your planners get their week back",
+            "losing_message": "AI transformation",
+            "source_doc": "icp-analytos.md",
+            "createdAt": "2026-07-08T18:26:57.678093+00:00"
+          },
+          {
+            "slug": "supply-chain-director",
+            "title": "Supply Chain Director",
+            "role_in_deal": "Champion/buyer (Stockly)",
+            "cares_about": "Inventory turns, working capital",
+            "winning_message": "21% inventory reduction in 90 days at a shop like yours",
+            "losing_message": "Feature lists",
+            "source_doc": "icp-analytos.md",
+            "createdAt": "2026-07-08T18:26:57.678093+00:00"
+          },
+          {
+            "slug": "quality-manager-engineer",
+            "title": "Quality Manager / Engineer",
+            "role_in_deal": "Champion (Inspectly)",
+            "cares_about": "Audit readiness, documentation backlog",
+            "winning_message": "4-6 hours per inspection plan down to 20 minutes, engineer stays in the loop",
+            "losing_message": "Replace your team",
+            "source_doc": "icp-analytos.md",
+            "createdAt": "2026-07-08T18:26:57.678093+00:00"
+          },
+          {
+            "slug": "cfo-pe-operating-partner",
+            "title": "CFO / PE Operating Partner",
+            "role_in_deal": "Economic buyer",
+            "cares_about": "EBITDA, capex vs opex, risk",
+            "winning_message": "Working capital release + perpetual license, 2-week POC proof",
+            "losing_message": "Vague ROI",
+            "source_doc": "icp-analytos.md",
+            "createdAt": "2026-07-08T18:26:57.678093+00:00"
+          }
+        ],
+        "ICPSegment": [
+          {
+            "slug": "mid-market-discrete-manufacturers",
+            "name": "Mid-Market Discrete Manufacturers (Direct)",
+            "industry": "Precision machining, medical device manufacturing, industrial equipment, packaging, automotive tier-2, electronics assembly, aerospace suppliers",
+            "company_size": "Mid-market",
+            "revenue_range": "$50M-$500M",
+            "employee_range": "100-2,000; 1-6 plants",
+            "erp_footprint": "NetSuite or SAP Business One preferred; Epicor/Infor acceptable",
+            "geography": "US first (Midwest/Southeast manufacturing belts), then EU",
+            "trigger_signals": [
+              "Still running kanban on physical cards or Excel min/max",
+              "Inventory write-downs or working-capital pressure from board/PE owner",
+              "Hiring posts for inventory planners or quality engineers",
+              "ISO 13485 / AS9100 certified or pursuing certification with manual FAI documentation",
+              "Recent NetStock evaluation or churn"
+            ],
+            "competitor_displacement": [
+              "NetStock",
+              "Spreadsheet-based min/max planning",
+              "InspectionXpert"
+            ],
+            "disqualifiers": [
+              "Process/continuous manufacturing (chemicals, food)",
+              "Revenue < $30M or Fortune 500",
+              "Homegrown ERP with no API access"
+            ],
+            "source_doc": "icp-analytos.md",
+            "createdAt": "2026-07-08T18:26:57.678093+00:00"
+          },
+          {
+            "slug": "pe-firms-operating-partners",
+            "name": "PE Firms & Operating Partners (Multiplier Channel)",
+            "industry": "Lower-middle-market PE funds with 3+ manufacturing portfolio companies",
+            "company_size": "PE fund level",
+            "revenue_range": "Portfolio companies in manufacturing",
+            "employee_range": null,
+            "erp_footprint": null,
+            "geography": "US",
+            "trigger_signals": [
+              "PE fund with 3+ manufacturing portfolio companies",
+              "EBITDA improvement initiative across portfolio",
+              "Working capital optimization mandate"
+            ],
+            "competitor_displacement": null,
+            "disqualifiers": null,
+            "source_doc": "icp-analytos.md",
+            "createdAt": "2026-07-08T18:26:57.678093+00:00"
+          }
+        ],
+        "Person": [],
+        "EmailThread": [],
+        "Decision": []
+      },
+      "edges": [
+        {
+          "type": "TARGETS",
+          "from_type": "Product",
+          "from_slug": "stockly",
+          "to_type": "ICPSegment",
+          "to_slug": "mid-market-discrete-manufacturers"
+        },
+        {
+          "type": "TARGETS",
+          "from_type": "Product",
+          "from_slug": "inspectly",
+          "to_type": "ICPSegment",
+          "to_slug": "mid-market-discrete-manufacturers"
+        },
+        {
+          "type": "TARGETS",
+          "from_type": "Product",
+          "from_slug": "stockly",
+          "to_type": "ICPSegment",
+          "to_slug": "pe-firms-operating-partners"
+        },
+        {
+          "type": "TARGETS",
+          "from_type": "Product",
+          "from_slug": "inspectly",
+          "to_type": "ICPSegment",
+          "to_slug": "pe-firms-operating-partners"
+        },
+        {
+          "type": "ICP_PERSONA",
+          "from_type": "ICPSegment",
+          "from_slug": "mid-market-discrete-manufacturers",
+          "to_type": "Persona",
+          "to_slug": "plant-manager"
+        },
+        {
+          "type": "ICP_PERSONA",
+          "from_type": "ICPSegment",
+          "from_slug": "mid-market-discrete-manufacturers",
+          "to_type": "Persona",
+          "to_slug": "supply-chain-director"
+        },
+        {
+          "type": "ICP_PERSONA",
+          "from_type": "ICPSegment",
+          "from_slug": "mid-market-discrete-manufacturers",
+          "to_type": "Persona",
+          "to_slug": "quality-manager-engineer"
+        },
+        {
+          "type": "ICP_PERSONA",
+          "from_type": "ICPSegment",
+          "from_slug": "mid-market-discrete-manufacturers",
+          "to_type": "Persona",
+          "to_slug": "cfo-pe-operating-partner"
+        }
+      ]
+    }
+  ]
+}

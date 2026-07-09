@@ -1,0 +1,6 @@
+{"from": "stockly", "to": "stockly-pull-kanban-engine"}
+{"from": "stockly", "to": "stockly-monte-carlo-sim"}
+{"from": "stockly", "to": "stockly-demand-shift-detection"}
+{"from": "stockly", "to": "stockly-erp-integration"}
+{"from": "stockly", "to": "stockly-autonomy-tiers"}
+{"from": "stockly", "to": "stockly-supplier-lead-time-intel"}
