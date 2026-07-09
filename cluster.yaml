@@ -1,0 +1,11 @@
+version: 1
+metadata:
+  name: analytos-brain
+graphs:
+  knowledge:
+    schema: schema.pg
+    queries: queries/
+policies:
+  base:
+    file: policies/base.policy.yaml
+    applies_to: [knowledge]

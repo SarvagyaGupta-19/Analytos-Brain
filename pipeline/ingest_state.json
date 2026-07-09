@@ -1,0 +1,107 @@
+{
+  "ingested_files": {
+    "email-01-stockly-pilot-thread.md": {
+      "hash": "5019d1d068e0eee0",
+      "run_id": "ea3a4f02d0f0",
+      "branch": "ingest/ea3a4f02d0f0",
+      "timestamp": "2026-07-08T17:47:19.769170+00:00",
+      "entity_counts": {
+        "ProofPoint": 4,
+        "Person": 3,
+        "EmailThread": 1,
+        "Decision": 2
+      }
+    },
+    "email-02-inspectly-medical-thread.md": {
+      "hash": "574b59351e6a0886",
+      "run_id": "ea3a4f02d0f0",
+      "branch": "ingest/ea3a4f02d0f0",
+      "timestamp": "2026-07-08T17:47:19.769170+00:00",
+      "entity_counts": {
+        "ProofPoint": 2,
+        "EmailThread": 1,
+        "Decision": 3
+      }
+    },
+    "icp-analytos.md": {
+      "hash": "37e6767364e7026d",
+      "run_id": "1e16c9c86ef2",
+      "branch": "ingest/1e16c9c86ef2",
+      "timestamp": "2026-07-08T18:26:57.745774+00:00",
+      "entity_counts": {
+        "Persona": 4,
+        "ICPSegment": 2
+      }
+    },
+    "inspectly-product-overview.md": {
+      "hash": "726e20ba50d7c709",
+      "run_id": "ea3a4f02d0f0",
+      "branch": "ingest/ea3a4f02d0f0",
+      "timestamp": "2026-07-08T17:47:19.769718+00:00",
+      "entity_counts": {
+        "Product": 1,
+        "Feature": 5,
+        "ProofPoint": 3
+      }
+    },
+    "stockly-product-overview.md": {
+      "hash": "0d75ad470ff242c9",
+      "run_id": "a9b2a0d1883d",
+      "branch": "ingest/a9b2a0d1883d",
+      "timestamp": "2026-07-08T18:06:00.317071+00:00",
+      "entity_counts": {
+        "Product": 1,
+        "Feature": 6,
+        "ProofPoint": 4
+      }
+    }
+  },
+  "runs": [
+    {
+      "run_id": "ea3a4f02d0f0",
+      "branch": "ingest/ea3a4f02d0f0",
+      "timestamp": "2026-07-08T17:47:19.769718+00:00",
+      "files_processed": [
+        "email-01-stockly-pilot-thread.md",
+        "email-02-inspectly-medical-thread.md",
+        "icp-analytos.md",
+        "inspectly-product-overview.md",
+        "stockly-product-overview.md"
+      ],
+      "status": "merged",
+      "auto_merged": true
+    },
+    {
+      "run_id": "a9b2a0d1883d",
+      "branch": "ingest/a9b2a0d1883d",
+      "timestamp": "2026-07-08T18:06:00.317071+00:00",
+      "files_processed": [
+        "stockly-product-overview.md"
+      ],
+      "status": "merged",
+      "auto_merged": false,
+      "merged_by": "admin",
+      "merged_at": "2026-07-08T18:08:39.738204+00:00"
+    },
+    {
+      "run_id": "71a085ae1375",
+      "branch": "ingest/71a085ae1375",
+      "timestamp": "2026-07-08T18:22:40.977834+00:00",
+      "files_processed": [
+        "icp-analytos.md"
+      ],
+      "status": "pending_review",
+      "auto_merged": false
+    },
+    {
+      "run_id": "1e16c9c86ef2",
+      "branch": "ingest/1e16c9c86ef2",
+      "timestamp": "2026-07-08T18:26:57.745774+00:00",
+      "files_processed": [
+        "icp-analytos.md"
+      ],
+      "status": "pending_review",
+      "auto_merged": false
+    }
+  ]
+}

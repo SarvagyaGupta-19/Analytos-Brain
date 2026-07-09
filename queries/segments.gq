@@ -1,0 +1,24 @@
+// ICP and Persona queries
+query list_segments() {
+    match { $s: ICPSegment }
+    return { $s.slug, $s.name, $s.industry, $s.company_size, $s.revenue_range, $s.trigger_signals, $s.competitor_displacement }
+    order { $s.name }
+}
+
+query get_segment($slug: String) {
+    match { $s: ICPSegment }
+    where $s.slug == $slug
+    return { $s.slug, $s.name, $s.industry, $s.company_size, $s.revenue_range, $s.employee_range, $s.erp_footprint, $s.geography, $s.trigger_signals, $s.competitor_displacement, $s.disqualifiers }
+}
+
+query segment_personas($segment_slug: String) {
+    match { $s: ICPSegment -[ICP_PERSONA]-> $pe: Persona }
+    where $s.slug == $segment_slug
+    return { $pe.slug, $pe.title, $pe.role_in_deal, $pe.cares_about, $pe.winning_message, $pe.losing_message }
+}
+
+query list_personas() {
+    match { $pe: Persona }
+    return { $pe.slug, $pe.title, $pe.role_in_deal, $pe.cares_about, $pe.winning_message }
+    order { $pe.title }
+}

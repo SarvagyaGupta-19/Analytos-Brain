@@ -1,0 +1,36 @@
+// Search and browse queries
+query search_entities($term: String) {
+    match { $p: Product }
+    where $p.name == $term
+    return { $p.slug, $p.name, $p.description }
+}
+
+query list_proofpoints() {
+    match { $pp: ProofPoint }
+    return { $pp.slug, $pp.metric_name, $pp.metric_value, $pp.context, $pp.approved_external }
+    order { $pp.metric_name }
+}
+
+query list_features() {
+    match { $f: Feature }
+    return { $f.slug, $f.name, $f.description, $f.benefit }
+    order { $f.name }
+}
+
+query list_people() {
+    match { $pe: Person }
+    return { $pe.slug, $pe.name, $pe.role, $pe.organization }
+    order { $pe.name }
+}
+
+query list_decisions() {
+    match { $d: Decision }
+    return { $d.slug, $d.title, $d.description, $d.decided_date }
+    order { $d.title }
+}
+
+query list_emails() {
+    match { $e: EmailThread }
+    return { $e.slug, $e.subject, $e.summary, $e.visibility, $e.date }
+    order { $e.date }
+}

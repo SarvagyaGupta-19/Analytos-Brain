@@ -1,0 +1,16 @@
+{
+  "mcpServers": {
+    "analytos-brain": {
+      "command": "npx",
+      "args": [
+        "-y",
+        "@modernrelay/omnigraph-mcp"
+      ],
+      "env": {
+        "OMNIGRAPH_URL": "http://localhost:8080",
+        "OMNIGRAPH_GRAPH": "knowledge",
+        "OMNIGRAPH_BEARER_TOKEN": ""
+      }
+    }
+  }
+}

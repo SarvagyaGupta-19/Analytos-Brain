@@ -1,0 +1,31 @@
+// Product queries
+query list_products() {
+    match { $p: Product }
+    return { $p.slug, $p.name, $p.description, $p.category, $p.status, $p.website }
+    order { $p.name }
+}
+
+query get_product($slug: String) {
+    match { $p: Product }
+    where $p.slug == $slug
+    return { $p.slug, $p.name, $p.tagline, $p.description, $p.category, $p.status, $p.website, $p.source_doc }
+}
+
+query product_features($product_slug: String) {
+    match { $p: Product -[HAS_FEATURE]-> $f: Feature }
+    where $p.slug == $product_slug
+    return { $f.slug, $f.name, $f.description, $f.benefit }
+    order { $f.name }
+}
+
+query product_proofpoints($product_slug: String) {
+    match { $p: Product -[PROVEN_BY]-> $pp: ProofPoint }
+    where $p.slug == $product_slug
+    return { $pp.slug, $pp.metric_name, $pp.metric_value, $pp.context, $pp.approved_external }
+}
+
+query product_segments($product_slug: String) {
+    match { $p: Product -[TARGETS]-> $s: ICPSegment }
+    where $p.slug == $product_slug
+    return { $s.slug, $s.name, $s.industry, $s.company_size, $s.revenue_range, $s.trigger_signals }
+}

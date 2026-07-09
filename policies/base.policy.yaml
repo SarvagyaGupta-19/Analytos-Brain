@@ -1,0 +1,41 @@
+# Graph-bound Cedar policy for the knowledge graph.
+# Three roles:
+#   act-admin:         full read/write/branch/merge (dashboard, HITL reviewer)
+#   act-content-agent: read Products, Features, ProofPoints — NO EmailThread
+#   act-gtm-agent:     read Products, ICPSegments, Personas, ProofPoints — NO EmailThread
+version: 1
+groups:
+  all_readers: ["act-admin", "act-content-agent", "act-gtm-agent"]
+  agents: ["act-content-agent", "act-gtm-agent"]
+  admins: ["act-admin"]
+protected_branches:
+  main:
+    allowed_merge_actors: ["act-admin"]
+rules:
+  # Admins: full access to everything
+  - effect: permit
+    principal: { in: admins }
+    actions: [query, mutate, branch, merge]
+    resource: "*"
+
+  # All readers can query most node types
+  - effect: permit
+    principal: { in: all_readers }
+    actions: [query]
+    resource:
+      node_types:
+        - Product
+        - Feature
+        - ProofPoint
+        - Persona
+        - ICPSegment
+        - Person
+        - Decision
+
+  # DENY agents from reading EmailThread nodes (internal-only content)
+  - effect: forbid
+    principal: { in: agents }
+    actions: [query]
+    resource:
+      node_types:
+        - EmailThread

@@ -1,0 +1,109 @@
+// Analytos Brain — Omnigraph Schema
+// Entity types for company knowledge graph
+
+// ──────────────────────────────────────────────
+// Core Nodes
+// ──────────────────────────────────────────────
+
+node Product {
+    slug: String @key
+    name: String @index
+    tagline: String?
+    description: String @index
+    category: String?
+    website: String?
+    status: String?
+    source_doc: String?
+    createdAt: DateTime
+}
+
+node Feature {
+    slug: String @key
+    name: String @index
+    description: String @index
+    benefit: String?
+    source_doc: String?
+    createdAt: DateTime
+}
+
+node ProofPoint {
+    slug: String @key
+    metric_name: String @index
+    metric_value: String
+    context: String?
+    approved_external: Bool?
+    source_doc: String?
+    createdAt: DateTime
+}
+
+node Persona {
+    slug: String @key
+    title: String @index
+    role_in_deal: String?
+    cares_about: String?
+    winning_message: String?
+    losing_message: String?
+    source_doc: String?
+    createdAt: DateTime
+}
+
+node ICPSegment {
+    slug: String @key
+    name: String @index
+    industry: String?
+    company_size: String?
+    revenue_range: String?
+    employee_range: String?
+    erp_footprint: String?
+    geography: String?
+    trigger_signals: [String]?
+    competitor_displacement: [String]?
+    disqualifiers: [String]?
+    source_doc: String?
+    createdAt: DateTime
+}
+
+node Person {
+    slug: String @key
+    name: String @index
+    role: String?
+    email: String?
+    organization: String?
+    source_doc: String?
+    createdAt: DateTime
+}
+
+node EmailThread {
+    slug: String @key
+    subject: String @index
+    summary: String?
+    key_points: [String]?
+    decisions: [String]?
+    visibility: enum(internal, public) @index
+    date: String?
+    source_doc: String?
+    createdAt: DateTime
+}
+
+node Decision {
+    slug: String @key
+    title: String @index
+    description: String?
+    rationale: String?
+    decided_date: String?
+    source_doc: String?
+    createdAt: DateTime
+}
+
+// ──────────────────────────────────────────────
+// Edges
+// ──────────────────────────────────────────────
+
+edge HAS_FEATURE: Product -> Feature {}
+edge PROVEN_BY: Product -> ProofPoint {}
+edge TARGETS: Product -> ICPSegment {}
+edge ICP_PERSONA: ICPSegment -> Persona {}
+edge DISCUSSED_IN: Product -> EmailThread {}
+edge DECIDED_BY: Decision -> Person {}
+edge MENTIONED_IN: Person -> EmailThread {}
+edge COMPETES_WITH: Product -> Product {}
