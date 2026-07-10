@@ -1,0 +1,855 @@
+{
+  "run_id": "f667fc061a99",
+  "branch": "ingest/f667fc061a99",
+  "timestamp": "2026-07-09T18:03:12.340996+00:00",
+  "files_processed": [
+    "email-01-stockly-pilot-thread.md",
+    "email-02-inspectly-medical-thread.md",
+    "icp-analytos.md",
+    "inspectly-product-overview.md",
+    "stockly-product-overview.md"
+  ],
+  "extractions": [
+    {
+      "source_file": "email-01-stockly-pilot-thread.md",
+      "entities": {
+        "Product": [],
+        "Feature": [],
+        "ProofPoint": [
+          {
+            "slug": "stockly-85k-dead-stock",
+            "metric_name": "Dead stock freed by demand-shift detection",
+            "metric_value": "$85K",
+            "context": "Demand-shift detector caught a phase-out SKU the planner had missed",
+            "approved_external": false,
+            "source_doc": "email-01-stockly-pilot-thread.md",
+            "createdAt": "2026-07-09T18:03:12.278060+00:00"
+          },
+          {
+            "slug": "stockly-3412-skus-live",
+            "metric_name": "SKUs on digital kanban",
+            "metric_value": "3,412 SKUs",
+            "context": "Live on digital kanban loops at pilot customer",
+            "approved_external": false,
+            "source_doc": "email-01-stockly-pilot-thread.md",
+            "createdAt": "2026-07-09T18:03:12.278060+00:00"
+          },
+          {
+            "slug": "stockly-sim-runtime",
+            "metric_name": "Monte Carlo simulation runtime",
+            "metric_value": "~14 minutes nightly",
+            "context": "Nightly simulation across all SKUs",
+            "approved_external": false,
+            "source_doc": "email-01-stockly-pilot-thread.md",
+            "createdAt": "2026-07-09T18:03:12.278060+00:00"
+          },
+          {
+            "slug": "stockly-supplier-lead-time-gap",
+            "metric_name": "Supplier quoted vs actual lead time gap",
+            "metric_value": "9 days average on top 50 suppliers",
+            "context": "Supplier lead-time module finding; great demo moment",
+            "approved_external": false,
+            "source_doc": "email-01-stockly-pilot-thread.md",
+            "createdAt": "2026-07-09T18:03:12.278060+00:00"
+          }
+        ],
+        "Persona": [],
+        "ICPSegment": [],
+        "Person": [
+          {
+            "slug": "santosh-thota",
+            "name": "Santosh Thota",
+            "role": "Team lead",
+            "email": "santosh@analytos.ai",
+            "organization": "Analytos",
+            "source_doc": "email-01-stockly-pilot-thread.md",
+            "createdAt": "2026-07-09T18:03:12.278060+00:00"
+          },
+          {
+            "slug": "narayan-laksham",
+            "name": "Narayan Laksham",
+            "role": "Leadership / Strategy",
+            "email": "narayan@analytos.ai",
+            "organization": "Analytos",
+            "source_doc": "email-01-stockly-pilot-thread.md",
+            "createdAt": "2026-07-09T18:03:12.278060+00:00"
+          },
+          {
+            "slug": "ashok-suthar",
+            "name": "Ashok Suthar",
+            "role": "Technical lead",
+            "email": "ashok@analytos.ai",
+            "organization": "Analytos",
+            "source_doc": "email-01-stockly-pilot-thread.md",
+            "createdAt": "2026-07-09T18:03:12.278060+00:00"
+          }
+        ],
+        "EmailThread": [
+          {
+            "slug": "email-stockly-pilot-90day",
+            "subject": "Stockly pilot \u2014 90-day numbers are in",
+            "summary": "Internal email thread discussing the 90-day Stockly pilot results at the precision machining customer. Includes final metrics, learnings about demand-shift detection and autonomy tiers, and strategic decisions about marketing positioning and PE conversations.",
+            "key_points": [
+              "On-hand inventory value down 21% (target was 15%)",
+              "Stockout events down 35%",
+              "Planner review time: 6 hrs/week to 55 min/week",
+              "3,412 SKUs live on digital kanban loops",
+              "Monte Carlo sim running nightly in ~14 min",
+              "Demand-shift detector caught phase-out SKU freeing ~$85K dead stock",
+              "Tier 2 autonomy adoption > Tier 1 recommend-only",
+              "Supplier lead-time gaps averaging 9 days on top 50 suppliers"
+            ],
+            "decisions": [
+              "Proof points approved for external use \u2014 keep client anonymous",
+              "Marketing angle: Pull Kanban + Monte Carlo beats forecast-push planning",
+              "PE conversations: lead with working capital release and perpetual license",
+              "Next pilots should target NetSuite shops first (faster integration)"
+            ],
+            "visibility": "internal",
+            "date": "2026-06-15",
+            "source_doc": "email-01-stockly-pilot-thread.md",
+            "createdAt": "2026-07-09T18:03:12.278060+00:00"
+          }
+        ],
+        "Decision": [
+          {
+            "slug": "decision-proof-points-approved",
+            "title": "Stockly proof points approved for external use",
+            "description": "Pilot metrics (21% inventory reduction, 35% fewer stockouts) approved for external use with client kept anonymous as 'Midwest precision machining company, $120M revenue'.",
+            "rationale": "Strong results exceed targets; anonymity required by client agreement",
+            "decided_date": "2026-06-15",
+            "source_doc": "email-01-stockly-pilot-thread.md",
+            "createdAt": "2026-07-09T18:03:12.278060+00:00"
+          },
+          {
+            "slug": "decision-netsuite-first",
+            "title": "Prioritize NetSuite shops for next pilots",
+            "description": "Next pilot candidates should be NetSuite shops first due to faster integration (1 week vs 3 weeks for SAP B1).",
+            "rationale": "SAP B1 integration took 3 weeks vs 1 week for NetSuite; faster POC timeline",
+            "decided_date": "2026-06-15",
+            "source_doc": "email-01-stockly-pilot-thread.md",
+            "createdAt": "2026-07-09T18:03:12.278060+00:00"
+          }
+        ]
+      },
+      "edges": [
+        {
+          "type": "MENTIONED_IN",
+          "from_type": "Person",
+          "from_slug": "santosh-thota",
+          "to_type": "EmailThread",
+          "to_slug": "email-stockly-pilot-90day"
+        },
+        {
+          "type": "MENTIONED_IN",
+          "from_type": "Person",
+          "from_slug": "narayan-laksham",
+          "to_type": "EmailThread",
+          "to_slug": "email-stockly-pilot-90day"
+        },
+        {
+          "type": "MENTIONED_IN",
+          "from_type": "Person",
+          "from_slug": "ashok-suthar",
+          "to_type": "EmailThread",
+          "to_slug": "email-stockly-pilot-90day"
+        },
+        {
+          "type": "DECIDED_BY",
+          "from_type": "Decision",
+          "from_slug": "decision-proof-points-approved",
+          "to_type": "Person",
+          "to_slug": "narayan-laksham"
+        },
+        {
+          "type": "DECIDED_BY",
+          "from_type": "Decision",
+          "from_slug": "decision-netsuite-first",
+          "to_type": "Person",
+          "to_slug": "narayan-laksham"
+        },
+        {
+          "type": "DISCUSSED_IN",
+          "from_type": "Product",
+          "from_slug": "stockly",
+          "to_type": "EmailThread",
+          "to_slug": "email-stockly-pilot-90day"
+        },
+        {
+          "type": "PROVEN_BY",
+          "from_type": "Product",
+          "from_slug": "stockly",
+          "to_type": "ProofPoint",
+          "to_slug": "stockly-85k-dead-stock"
+        },
+        {
+          "type": "PROVEN_BY",
+          "from_type": "Product",
+          "from_slug": "stockly",
+          "to_type": "ProofPoint",
+          "to_slug": "stockly-3412-skus-live"
+        },
+        {
+          "type": "PROVEN_BY",
+          "from_type": "Product",
+          "from_slug": "stockly",
+          "to_type": "ProofPoint",
+          "to_slug": "stockly-sim-runtime"
+        },
+        {
+          "type": "PROVEN_BY",
+          "from_type": "Product",
+          "from_slug": "stockly",
+          "to_type": "ProofPoint",
+          "to_slug": "stockly-supplier-lead-time-gap"
+        }
+      ]
+    },
+    {
+      "source_file": "email-02-inspectly-medical-thread.md",
+      "entities": {
+        "Product": [],
+        "Feature": [],
+        "ProofPoint": [
+          {
+            "slug": "inspectly-18min-avg",
+            "metric_name": "Average plan generation time",
+            "metric_value": "18 minutes",
+            "context": "Average across four production parts at medical device customer",
+            "approved_external": false,
+            "source_doc": "email-02-inspectly-medical-thread.md",
+            "createdAt": "2026-07-09T18:03:12.280821+00:00"
+          },
+          {
+            "slug": "inspectly-7-of-140-changes",
+            "metric_name": "Revision diff precision",
+            "metric_value": "7 changed out of 140 total characteristics",
+            "context": "Revision-diff feature highlighted only changed items for re-inspection",
+            "approved_external": false,
+            "source_doc": "email-02-inspectly-medical-thread.md",
+            "createdAt": "2026-07-09T18:03:12.280821+00:00"
+          }
+        ],
+        "Persona": [],
+        "ICPSegment": [],
+        "Person": [],
+        "EmailThread": [
+          {
+            "slug": "email-inspectly-medical-4parts",
+            "subject": "Inspectly \u2014 4 parts processed, verification loop working",
+            "summary": "Internal email thread about Inspectly milestone: four production part numbers processed end-to-end at the medical device customer. Discusses extraction accuracy, revision-diff feature, and GTM positioning.",
+            "key_points": [
+              "Four production part numbers fully processed end-to-end",
+              "92% first-pass extraction accuracy held across all four parts",
+              "Average plan generation time now 18 minutes vs 4-6 hours",
+              "Revision-diff highlighted 7 changed characteristics out of 140 total",
+              "Quality manager quote: 'first time a rev change didn't ruin my week'",
+              "Inspectly deploys per-client and is on-prem friendly",
+              "Same perpetual license structure as Stockly"
+            ],
+            "decisions": [
+              "Client name stays confidential \u2014 externally 'a leading medical device manufacturer'",
+              "Story is NOT 'AI replaces quality engineers' \u2014 it's 'engineer stays in the loop, drudgery disappears'",
+              "Expansion targets: aerospace suppliers doing FAI packages under AS9100",
+              "Revision-diff demo added to standard deck"
+            ],
+            "visibility": "internal",
+            "date": "2026-06-18",
+            "source_doc": "email-02-inspectly-medical-thread.md",
+            "createdAt": "2026-07-09T18:03:12.280821+00:00"
+          }
+        ],
+        "Decision": [
+          {
+            "slug": "decision-inspectly-client-confidential",
+            "title": "Inspectly client name stays confidential",
+            "description": "Externally refer to the medical device customer as 'a leading medical device manufacturer'. Non-negotiable.",
+            "rationale": "Client confidentiality agreement",
+            "decided_date": "2026-06-18",
+            "source_doc": "email-02-inspectly-medical-thread.md",
+            "createdAt": "2026-07-09T18:03:12.280821+00:00"
+          },
+          {
+            "slug": "decision-inspectly-positioning",
+            "title": "Inspectly positioning: engineer stays in the loop",
+            "description": "The story is NOT 'AI replaces quality engineers' \u2014 it's 'engineer stays in the loop, drudgery disappears'. The verification step is a feature, not a limitation.",
+            "rationale": "Regulated buyers (ISO 13485, AS9100) need human sign-off anyway",
+            "decided_date": "2026-06-18",
+            "source_doc": "email-02-inspectly-medical-thread.md",
+            "createdAt": "2026-07-09T18:03:12.280821+00:00"
+          },
+          {
+            "slug": "decision-aerospace-expansion",
+            "title": "Expand Inspectly to aerospace suppliers",
+            "description": "Target aerospace suppliers doing FAI packages under AS9100. Prioritize shops posting job openings for quality engineers.",
+            "rationale": "Same motion as medical device \u2014 documentation backlog is the trigger signal",
+            "decided_date": "2026-06-18",
+            "source_doc": "email-02-inspectly-medical-thread.md",
+            "createdAt": "2026-07-09T18:03:12.280821+00:00"
+          }
+        ]
+      },
+      "edges": [
+        {
+          "type": "MENTIONED_IN",
+          "from_type": "Person",
+          "from_slug": "santosh-thota",
+          "to_type": "EmailThread",
+          "to_slug": "email-inspectly-medical-4parts"
+        },
+        {
+          "type": "MENTIONED_IN",
+          "from_type": "Person",
+          "from_slug": "narayan-laksham",
+          "to_type": "EmailThread",
+          "to_slug": "email-inspectly-medical-4parts"
+        },
+        {
+          "type": "MENTIONED_IN",
+          "from_type": "Person",
+          "from_slug": "ashok-suthar",
+          "to_type": "EmailThread",
+          "to_slug": "email-inspectly-medical-4parts"
+        },
+        {
+          "type": "DECIDED_BY",
+          "from_type": "Decision",
+          "from_slug": "decision-inspectly-client-confidential",
+          "to_type": "Person",
+          "to_slug": "narayan-laksham"
+        },
+        {
+          "type": "DECIDED_BY",
+          "from_type": "Decision",
+          "from_slug": "decision-inspectly-positioning",
+          "to_type": "Person",
+          "to_slug": "narayan-laksham"
+        },
+        {
+          "type": "DECIDED_BY",
+          "from_type": "Decision",
+          "from_slug": "decision-aerospace-expansion",
+          "to_type": "Person",
+          "to_slug": "narayan-laksham"
+        },
+        {
+          "type": "DISCUSSED_IN",
+          "from_type": "Product",
+          "from_slug": "inspectly",
+          "to_type": "EmailThread",
+          "to_slug": "email-inspectly-medical-4parts"
+        },
+        {
+          "type": "PROVEN_BY",
+          "from_type": "Product",
+          "from_slug": "inspectly",
+          "to_type": "ProofPoint",
+          "to_slug": "inspectly-18min-avg"
+        },
+        {
+          "type": "PROVEN_BY",
+          "from_type": "Product",
+          "from_slug": "inspectly",
+          "to_type": "ProofPoint",
+          "to_slug": "inspectly-7-of-140-changes"
+        }
+      ]
+    },
+    {
+      "source_file": "icp-analytos.md",
+      "entities": {
+        "Product": [],
+        "Feature": [],
+        "ProofPoint": [],
+        "Persona": [
+          {
+            "slug": "plant-manager",
+            "title": "Plant Manager",
+            "role_in_deal": "Champion (Stockly)",
+            "cares_about": "Stockouts, expediting chaos, floor discipline",
+            "winning_message": "Fewer stockouts, less firefighting, your planners get their week back",
+            "losing_message": "AI transformation",
+            "source_doc": "icp-analytos.md",
+            "createdAt": "2026-07-09T18:03:12.280821+00:00"
+          },
+          {
+            "slug": "supply-chain-director",
+            "title": "Supply Chain Director",
+            "role_in_deal": "Champion/buyer (Stockly)",
+            "cares_about": "Inventory turns, working capital",
+            "winning_message": "21% inventory reduction in 90 days at a shop like yours",
+            "losing_message": "Feature lists",
+            "source_doc": "icp-analytos.md",
+            "createdAt": "2026-07-09T18:03:12.280821+00:00"
+          },
+          {
+            "slug": "quality-manager-engineer",
+            "title": "Quality Manager / Engineer",
+            "role_in_deal": "Champion (Inspectly)",
+            "cares_about": "Audit readiness, documentation backlog",
+            "winning_message": "4-6 hours per inspection plan down to 20 minutes, engineer stays in the loop",
+            "losing_message": "Replace your team",
+            "source_doc": "icp-analytos.md",
+            "createdAt": "2026-07-09T18:03:12.280821+00:00"
+          },
+          {
+            "slug": "cfo-pe-operating-partner",
+            "title": "CFO / PE Operating Partner",
+            "role_in_deal": "Economic buyer",
+            "cares_about": "EBITDA, capex vs opex, risk",
+            "winning_message": "Working capital release + perpetual license, 2-week POC proof",
+            "losing_message": "Vague ROI",
+            "source_doc": "icp-analytos.md",
+            "createdAt": "2026-07-09T18:03:12.280821+00:00"
+          }
+        ],
+        "ICPSegment": [
+          {
+            "slug": "mid-market-discrete-manufacturers",
+            "name": "Mid-Market Discrete Manufacturers (Direct)",
+            "industry": "Precision machining, medical device manufacturing, industrial equipment, packaging, automotive tier-2, electronics assembly, aerospace suppliers",
+            "company_size": "Mid-market",
+            "revenue_range": "$50M-$500M",
+            "employee_range": "100-2,000; 1-6 plants",
+            "erp_footprint": "NetSuite or SAP Business One preferred; Epicor/Infor acceptable",
+            "geography": "US first (Midwest/Southeast manufacturing belts), then EU",
+            "trigger_signals": [
+              "Still running kanban on physical cards or Excel min/max",
+              "Inventory write-downs or working-capital pressure from board/PE owner",
+              "Hiring posts for inventory planners or quality engineers",
+              "ISO 13485 / AS9100 certified or pursuing certification with manual FAI documentation",
+              "Recent NetStock evaluation or churn"
+            ],
+            "competitor_displacement": [
+              "NetStock",
+              "Spreadsheet-based min/max planning",
+              "InspectionXpert"
+            ],
+            "disqualifiers": [
+              "Process/continuous manufacturing (chemicals, food)",
+              "Revenue < $30M or Fortune 500",
+              "Homegrown ERP with no API access"
+            ],
+            "source_doc": "icp-analytos.md",
+            "createdAt": "2026-07-09T18:03:12.280821+00:00"
+          },
+          {
+            "slug": "pe-firms-operating-partners",
+            "name": "PE Firms & Operating Partners (Multiplier Channel)",
+            "industry": "Lower-middle-market PE funds with 3+ manufacturing portfolio companies",
+            "company_size": "PE fund level",
+            "revenue_range": "Portfolio companies in manufacturing",
+            "employee_range": null,
+            "erp_footprint": null,
+            "geography": "US",
+            "trigger_signals": [
+              "PE fund with 3+ manufacturing portfolio companies",
+              "EBITDA improvement initiative across portfolio",
+              "Working capital optimization mandate"
+            ],
+            "competitor_displacement": null,
+            "disqualifiers": null,
+            "source_doc": "icp-analytos.md",
+            "createdAt": "2026-07-09T18:03:12.280821+00:00"
+          }
+        ],
+        "Person": [],
+        "EmailThread": [],
+        "Decision": []
+      },
+      "edges": [
+        {
+          "type": "TARGETS",
+          "from_type": "Product",
+          "from_slug": "stockly",
+          "to_type": "ICPSegment",
+          "to_slug": "mid-market-discrete-manufacturers"
+        },
+        {
+          "type": "TARGETS",
+          "from_type": "Product",
+          "from_slug": "inspectly",
+          "to_type": "ICPSegment",
+          "to_slug": "mid-market-discrete-manufacturers"
+        },
+        {
+          "type": "TARGETS",
+          "from_type": "Product",
+          "from_slug": "stockly",
+          "to_type": "ICPSegment",
+          "to_slug": "pe-firms-operating-partners"
+        },
+        {
+          "type": "TARGETS",
+          "from_type": "Product",
+          "from_slug": "inspectly",
+          "to_type": "ICPSegment",
+          "to_slug": "pe-firms-operating-partners"
+        },
+        {
+          "type": "ICP_PERSONA",
+          "from_type": "ICPSegment",
+          "from_slug": "mid-market-discrete-manufacturers",
+          "to_type": "Persona",
+          "to_slug": "plant-manager"
+        },
+        {
+          "type": "ICP_PERSONA",
+          "from_type": "ICPSegment",
+          "from_slug": "mid-market-discrete-manufacturers",
+          "to_type": "Persona",
+          "to_slug": "supply-chain-director"
+        },
+        {
+          "type": "ICP_PERSONA",
+          "from_type": "ICPSegment",
+          "from_slug": "mid-market-discrete-manufacturers",
+          "to_type": "Persona",
+          "to_slug": "quality-manager-engineer"
+        },
+        {
+          "type": "ICP_PERSONA",
+          "from_type": "ICPSegment",
+          "from_slug": "mid-market-discrete-manufacturers",
+          "to_type": "Persona",
+          "to_slug": "cfo-pe-operating-partner"
+        }
+      ]
+    },
+    {
+      "source_file": "inspectly-product-overview.md",
+      "entities": {
+        "Product": [
+          {
+            "slug": "inspectly",
+            "name": "Inspectly",
+            "tagline": "Engineering drawing to inspection plan automation",
+            "description": "Inspectly reads engineering drawings (PDF/TIFF) and automatically generates ballooned inspection plan workbooks in Excel \u2014 the documents quality engineers otherwise build by hand for every part revision.",
+            "category": "Engineering drawing \u2192 inspection plan automation",
+            "website": "inspectly.analytos.ai",
+            "status": "In production with a medical device manufacturing customer",
+            "source_doc": "inspectly-product-overview.md",
+            "createdAt": "2026-07-09T18:03:12.284265+00:00"
+          }
+        ],
+        "Feature": [
+          {
+            "slug": "inspectly-dimension-extraction",
+            "name": "Automated Dimension Extraction",
+            "description": "Vision model reads drawings and extracts dimensions, tolerances, GD&T symbols, notes, and title-block metadata.",
+            "benefit": "Eliminates manual reading of complex engineering drawings",
+            "source_doc": "inspectly-product-overview.md",
+            "createdAt": "2026-07-09T18:03:12.284265+00:00"
+          },
+          {
+            "slug": "inspectly-balloon-numbering",
+            "name": "Balloon Numbering",
+            "description": "Auto-balloons each characteristic on the drawing and keeps balloon numbers consistent across revisions.",
+            "benefit": "Consistent numbering that survives revision changes",
+            "source_doc": "inspectly-product-overview.md",
+            "createdAt": "2026-07-09T18:03:12.284265+00:00"
+          },
+          {
+            "slug": "inspectly-excel-plan-gen",
+            "name": "Excel Inspection Plan Generation",
+            "description": "Outputs the customer's own inspection plan template (characteristic #, nominal, tolerance, method, gauge) ready for FAI/PPAP packages.",
+            "benefit": "Ready-to-use output in customer's format",
+            "source_doc": "inspectly-product-overview.md",
+            "createdAt": "2026-07-09T18:03:12.284265+00:00"
+          },
+          {
+            "slug": "inspectly-revision-diffing",
+            "name": "Revision Diffing",
+            "description": "Compares drawing rev B vs rev A and highlights changed characteristics only, so quality teams re-inspect what changed.",
+            "benefit": "Only re-inspect what actually changed between revisions",
+            "source_doc": "inspectly-product-overview.md",
+            "createdAt": "2026-07-09T18:03:12.284265+00:00"
+          },
+          {
+            "slug": "inspectly-human-verification",
+            "name": "Human Verification Step",
+            "description": "Every extracted plan goes to a quality engineer for review before release; corrections feed back to improve extraction.",
+            "benefit": "Maintains human oversight for regulated environments",
+            "source_doc": "inspectly-product-overview.md",
+            "createdAt": "2026-07-09T18:03:12.284265+00:00"
+          }
+        ],
+        "ProofPoint": [
+          {
+            "slug": "inspectly-time-reduction",
+            "metric_name": "Inspection plan creation time reduction",
+            "metric_value": "4-6 hours per part to under 20 minutes",
+            "context": "At a leading medical device manufacturer",
+            "approved_external": true,
+            "source_doc": "inspectly-product-overview.md",
+            "createdAt": "2026-07-09T18:03:12.284265+00:00"
+          },
+          {
+            "slug": "inspectly-92pct-accuracy",
+            "metric_name": "First-pass dimension extraction accuracy",
+            "metric_value": "92%",
+            "context": "Across initial four production part numbers; remaining 8% caught in human verification",
+            "approved_external": true,
+            "source_doc": "inspectly-product-overview.md",
+            "createdAt": "2026-07-09T18:03:12.284265+00:00"
+          },
+          {
+            "slug": "inspectly-iso-support",
+            "metric_name": "Quality standard support",
+            "metric_value": "ISO 13485 and AS9100",
+            "context": "Supports regulated quality documentation contexts",
+            "approved_external": true,
+            "source_doc": "inspectly-product-overview.md",
+            "createdAt": "2026-07-09T18:03:12.284265+00:00"
+          }
+        ],
+        "Persona": [],
+        "ICPSegment": [],
+        "Person": [],
+        "EmailThread": [],
+        "Decision": []
+      },
+      "edges": [
+        {
+          "type": "HAS_FEATURE",
+          "from_type": "Product",
+          "from_slug": "inspectly",
+          "to_type": "Feature",
+          "to_slug": "inspectly-dimension-extraction"
+        },
+        {
+          "type": "HAS_FEATURE",
+          "from_type": "Product",
+          "from_slug": "inspectly",
+          "to_type": "Feature",
+          "to_slug": "inspectly-balloon-numbering"
+        },
+        {
+          "type": "HAS_FEATURE",
+          "from_type": "Product",
+          "from_slug": "inspectly",
+          "to_type": "Feature",
+          "to_slug": "inspectly-excel-plan-gen"
+        },
+        {
+          "type": "HAS_FEATURE",
+          "from_type": "Product",
+          "from_slug": "inspectly",
+          "to_type": "Feature",
+          "to_slug": "inspectly-revision-diffing"
+        },
+        {
+          "type": "HAS_FEATURE",
+          "from_type": "Product",
+          "from_slug": "inspectly",
+          "to_type": "Feature",
+          "to_slug": "inspectly-human-verification"
+        },
+        {
+          "type": "PROVEN_BY",
+          "from_type": "Product",
+          "from_slug": "inspectly",
+          "to_type": "ProofPoint",
+          "to_slug": "inspectly-time-reduction"
+        },
+        {
+          "type": "PROVEN_BY",
+          "from_type": "Product",
+          "from_slug": "inspectly",
+          "to_type": "ProofPoint",
+          "to_slug": "inspectly-92pct-accuracy"
+        },
+        {
+          "type": "PROVEN_BY",
+          "from_type": "Product",
+          "from_slug": "inspectly",
+          "to_type": "ProofPoint",
+          "to_slug": "inspectly-iso-support"
+        }
+      ]
+    },
+    {
+      "source_file": "stockly-product-overview.md",
+      "entities": {
+        "Product": [
+          {
+            "slug": "stockly",
+            "name": "Stockly",
+            "tagline": "AI-driven Pull Kanban inventory intelligence for discrete manufacturing",
+            "description": "Stockly replaces manual kanban cards and replenishment spreadsheets with an AI-driven Pull Kanban engine. It continuously right-sizes kanban loops and safety stock so plants stop carrying excess inventory without risking stockouts.",
+            "category": "Pull Kanban inventory intelligence for discrete manufacturing",
+            "website": "stockly.analytos.ai",
+            "status": "In production with pilot customers",
+            "source_doc": "stockly-product-overview.md",
+            "createdAt": "2026-07-09T18:03:12.286276+00:00"
+          }
+        ],
+        "Feature": [
+          {
+            "slug": "stockly-pull-kanban-engine",
+            "name": "Pull Kanban Engine",
+            "description": "Digital kanban loops per SKU/work-center, automatic card sizing and re-sizing as demand shifts.",
+            "benefit": "Eliminates manual kanban cards and right-sizes inventory automatically",
+            "source_doc": "stockly-product-overview.md",
+            "createdAt": "2026-07-09T18:03:12.286276+00:00"
+          },
+          {
+            "slug": "stockly-monte-carlo-sim",
+            "name": "Monte Carlo Safety-Stock Simulation",
+            "description": "Runs 10,000 demand/lead-time scenarios per SKU nightly to recommend optimal safety stock, instead of static min/max rules.",
+            "benefit": "Data-driven safety stock instead of guesswork",
+            "source_doc": "stockly-product-overview.md",
+            "createdAt": "2026-07-09T18:03:12.286276+00:00"
+          },
+          {
+            "slug": "stockly-demand-shift-detection",
+            "name": "Demand-Shift Detection",
+            "description": "Flags SKUs whose consumption pattern changed (seasonality, new customer, phase-out) and proposes loop adjustments with human approval.",
+            "benefit": "Catches pattern changes that humans miss",
+            "source_doc": "stockly-product-overview.md",
+            "createdAt": "2026-07-09T18:03:12.286276+00:00"
+          },
+          {
+            "slug": "stockly-erp-integration",
+            "name": "ERP Integration",
+            "description": "Native connectors for NetSuite and SAP Business One; reads item masters, open POs, consumption; writes recommended reorder signals.",
+            "benefit": "Works with existing ERP infrastructure",
+            "source_doc": "stockly-product-overview.md",
+            "createdAt": "2026-07-09T18:03:12.286276+00:00"
+          },
+          {
+            "slug": "stockly-autonomy-tiers",
+            "name": "Autonomy Tiers",
+            "description": "Tier 1 recommend-only, Tier 2 auto-adjust with approval, Tier 3 fully autonomous replenishment signals; every agent action is logged separately from human actions.",
+            "benefit": "Gradual trust-building from recommendation to full autonomy",
+            "source_doc": "stockly-product-overview.md",
+            "createdAt": "2026-07-09T18:03:12.286276+00:00"
+          },
+          {
+            "slug": "stockly-supplier-lead-time-intel",
+            "name": "Supplier Lead-Time Intelligence",
+            "description": "Learns actual vs. quoted lead times per supplier and feeds the simulation.",
+            "benefit": "Uses real supplier data instead of quoted lead times",
+            "source_doc": "stockly-product-overview.md",
+            "createdAt": "2026-07-09T18:03:12.286276+00:00"
+          }
+        ],
+        "ProofPoint": [
+          {
+            "slug": "stockly-21pct-inventory-reduction",
+            "metric_name": "On-hand inventory value reduction",
+            "metric_value": "21%",
+            "context": "Pilot at Midwest precision machining company ($120M revenue, ~3,400 active SKUs) within 90 days",
+            "approved_external": true,
+            "source_doc": "stockly-product-overview.md",
+            "createdAt": "2026-07-09T18:03:12.286276+00:00"
+          },
+          {
+            "slug": "stockly-35pct-fewer-stockouts",
+            "metric_name": "Fewer stockout events",
+            "metric_value": "35%",
+            "context": "Same pilot, 90-day period",
+            "approved_external": true,
+            "source_doc": "stockly-product-overview.md",
+            "createdAt": "2026-07-09T18:03:12.286276+00:00"
+          },
+          {
+            "slug": "stockly-planner-time-reduction",
+            "metric_name": "Planner replenishment review time reduction",
+            "metric_value": "6 hours/week to under 1 hour/week",
+            "context": "Inventory planner at pilot customer",
+            "approved_external": true,
+            "source_doc": "stockly-product-overview.md",
+            "createdAt": "2026-07-09T18:03:12.286276+00:00"
+          },
+          {
+            "slug": "stockly-deployment-timeline",
+            "metric_name": "Deployment timeline",
+            "metric_value": "2-week POC, 90 days to full production",
+            "context": "Standard Analytos deployment model",
+            "approved_external": true,
+            "source_doc": "stockly-product-overview.md",
+            "createdAt": "2026-07-09T18:03:12.286276+00:00"
+          }
+        ],
+        "Persona": [],
+        "ICPSegment": [],
+        "Person": [],
+        "EmailThread": [],
+        "Decision": []
+      },
+      "edges": [
+        {
+          "type": "HAS_FEATURE",
+          "from_type": "Product",
+          "from_slug": "stockly",
+          "to_type": "Feature",
+          "to_slug": "stockly-pull-kanban-engine"
+        },
+        {
+          "type": "HAS_FEATURE",
+          "from_type": "Product",
+          "from_slug": "stockly",
+          "to_type": "Feature",
+          "to_slug": "stockly-monte-carlo-sim"
+        },
+        {
+          "type": "HAS_FEATURE",
+          "from_type": "Product",
+          "from_slug": "stockly",
+          "to_type": "Feature",
+          "to_slug": "stockly-demand-shift-detection"
+        },
+        {
+          "type": "HAS_FEATURE",
+          "from_type": "Product",
+          "from_slug": "stockly",
+          "to_type": "Feature",
+          "to_slug": "stockly-erp-integration"
+        },
+        {
+          "type": "HAS_FEATURE",
+          "from_type": "Product",
+          "from_slug": "stockly",
+          "to_type": "Feature",
+          "to_slug": "stockly-autonomy-tiers"
+        },
+        {
+          "type": "HAS_FEATURE",
+          "from_type": "Product",
+          "from_slug": "stockly",
+          "to_type": "Feature",
+          "to_slug": "stockly-supplier-lead-time-intel"
+        },
+        {
+          "type": "PROVEN_BY",
+          "from_type": "Product",
+          "from_slug": "stockly",
+          "to_type": "ProofPoint",
+          "to_slug": "stockly-21pct-inventory-reduction"
+        },
+        {
+          "type": "PROVEN_BY",
+          "from_type": "Product",
+          "from_slug": "stockly",
+          "to_type": "ProofPoint",
+          "to_slug": "stockly-35pct-fewer-stockouts"
+        },
+        {
+          "type": "PROVEN_BY",
+          "from_type": "Product",
+          "from_slug": "stockly",
+          "to_type": "ProofPoint",
+          "to_slug": "stockly-planner-time-reduction"
+        },
+        {
+          "type": "PROVEN_BY",
+          "from_type": "Product",
+          "from_slug": "stockly",
+          "to_type": "ProofPoint",
+          "to_slug": "stockly-deployment-timeline"
+        }
+      ]
+    }
+  ]
+}

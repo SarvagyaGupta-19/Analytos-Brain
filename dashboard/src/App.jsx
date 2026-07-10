@@ -151,7 +151,7 @@ function App() {
               {entityTypes.map(type => (
                 <button key={type}
                   className={`type-tab ${selectedType === type ? 'active' : ''}`}
-                  onClick={() => { setSelectedType(type); fetchEntities(type) }}>
+                  onClick={() => setSelectedType(type)}>
                   {type}
                   {entities?.summary?.[type] != null && (
                     <span className="type-count">{entities.summary[type]}</span>

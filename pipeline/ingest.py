@@ -247,7 +247,8 @@ def run_pipeline(
 
 def main():
     parser = argparse.ArgumentParser(description="Analytos Brain Ingestion Pipeline")
-    parser.add_argument("--seed-dir", default="../seed-data",
+    script_dir = os.path.dirname(os.path.abspath(__file__))
+    parser.add_argument("--seed-dir", default=os.path.join(script_dir, "../seed-data"),
                         help="Directory containing seed .md documents")
     parser.add_argument("--graph-path", default="../graphs/knowledge.omni",
                         help="Path to the Omnigraph graph")
